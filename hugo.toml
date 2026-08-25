@@ -1,3 +1,3 @@
-baseURL = 'https://example.org/'
-locale = 'en-us'
-title = 'My New Hugo Project'
+baseURL = 'https://elcaminodelartesano.es/'
+languageCode = 'es-es'
+title = 'El Camino del Artesano'
